@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AtraTestSuite" parallel="false">
+
+    <test name="NavigationTests">
+        <classes>
+            <class name="tests.NavigationTest"/>
+        </classes>
+    </test>
+
+    <test name="ContactUsFormTests">
+        <classes>
+            <class name="tests.ContactUsFormTest"/>
+        </classes>
+    </test>
+
+    <test name="ApplyJobFormTests">
+        <classes>
+            <class name="tests.ApplyJobFormTest"/>
+        </classes>
+    </test>
+
+    <test name="ProductsFilterTests">
+        <classes>
+            <class name="tests.ProductsFilterTest"/>
+        </classes>
+    </test>
+
+</suite>
